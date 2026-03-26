@@ -1,0 +1,51 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Database / Local Data
+*.sqlite3
+postgres-data/
+pgdata/
+db/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# dlt library specifics (local pipelines, credentials, etc)
+.dlt/
+
+# Python packaging/distribution
+dist/
+build/
+*.egg-info/
+.eggs/
